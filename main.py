@@ -20,6 +20,8 @@ def main() -> None:
     assert "\n" not in LINE
     assert "'budget,'" in LINE and "20% more" in LINE
     assert "train him" in LINE and "resignation" in LINE
+    # The punchline pairs his Friday start with the exit.
+    assert LINE.endswith("He starts Friday; I don't.")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE)
